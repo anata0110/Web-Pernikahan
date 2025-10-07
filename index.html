@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>  
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Undangan Pernikahan - Putra & Putri</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/2d1b7b4f6a.js" crossorigin="anonymous"></script>
+</head>
+<body>
+ <div class="audio-player">
+    <h2>Westlife - Beautiful in White</h2>
+    <audio controls autoplay loop>
+      <source src="Westlife - Beautiful in White.mp3" type="audio/mpeg">
+      Browser kamu tidak mendukung audio.
+    </audio>
+  </div>
+    <section class="slide active" id="slide1">
+      <div class="content animate">
+        <h1 class="wedding-title">Undangan Pernikahan</h1>
+        <h2 class="couple-name">Putra<span>&</span>Putri</h2>
+        <p class="intro">Dengan penuh kebahagiaan, kami mengundang Anda untuk hadir dalam momen istimewa kami.</p>
+        <button class="down-btn" onclick="nextSlide()">Lanjutkan<i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </section> 
+    <section class="slide" id="slide2">
+      <div class="content animate">
+        <h2 class="section-title">Pasangan Mempelai</h2>
+        <div class="couples">
+          <div>
+            <img src="download (1).jpg" alt="Anata">
+            <p class="name">Putra</p>
+          </div>
+          <span class="and-heart"><i class="fa-solid fa-heart"></i  ></span>
+          <div>
+            <img src="download.jpg" alt="Pasangan">
+            <p class="name">putri</p>
+          </div>
+        </div>
+        <p class="story">Dua hati , Satu tujuan bersama.</p>
+        <button class="down-btn" onclick="nextSlide()">Lanjutkan<i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </section>
+    <section class="slide" id="slide3">
+      <div class="content animate">
+        <h2 class="section-title">Informasi Acara</h2>
+        <div class="event-details">
+          <p>
+            <i class="fa-solid fa-calendar-days"></i> <b>Tanggal:</b> 10 Oktober 2025 <br>
+            <i class="fa-solid fa-clock"></i> <b>Waktu:</b> 08.00 WIB <br>
+            <i class="fa-solid fa-location-dot"></i> <b>Tempat:</b> Hotel Pacific Palace
+          </p>
+        </div>
+        <div id="countdown" class="countdown-box">
+          <h3><i class="fa-regular fa-hourglass-half"></i> Menuju Hari Bahagia</h3>
+          <div id="timer" class="timer">
+            <span id="days">00</span><span class="label"> Hari </span>
+            <span id="hours">00</span><span class="label"> Jam </span>
+            <span id="minutes">00</span><span class="label"> Menit </span>
+            <span id="seconds">00</span><span class="label"> Detik</span>
+          </div>
+        </div>
+        <button class="down-btn" onclick="nextSlide()">Lanjutkan<i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </section>
+    <section class="slide" id="slide4">
+      <div class="content animate">
+        <h2 class="section-title"></h2>
+        <div class="gallery">
+          <img src="images (1).jpg" alt="Galeri 1">
+          <img src="images (2).jpg" alt="Galeri 2">
+          <img src="images.jpg" alt="Galeri 3">
+        </div>
+        <p class="gallery-caption">Momen kebersamaan yang penuh makna.</p>
+        <button class="down-btn" onclick="nextSlide()">Lanjutkan<i class="fa-solid fa-chevron-down"></i></button>
+      </div>
+    </section>
+    <section class="slide" id="slide5">
+      <div class="content animate">
+        <h2 class="section-title">Daftar</h2>
+        <form id="rsvpForm">
+          <input type="text" placeholder="Nama Anda" required>
+          <textarea placeholder="Ucapan" required></textarea>
+          <button type="submit"><i class="fa-solid fa-paper-plane"></i> Kirim</button>
+        </form>
+        <div id="ucapanList"></div>
+      </div>
+    </section>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
